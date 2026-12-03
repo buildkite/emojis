@@ -1,5 +1,11 @@
 [
   {
+    "name": "cue",
+    "image": "img-buildkite-64/cue.png",
+    "category": "Buildkite",
+    "aliases": ["cuelang"]
+  },
+  {
     "name": "valkey",
     "image": "img-buildkite-64/valkey.png",
     "category": "Buildkite",
