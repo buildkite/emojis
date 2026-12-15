@@ -3038,12 +3038,6 @@
     "aliases": []
   },
   {
-    "name": "fabric",
-    "image": "img-buildkite-64/fabric.png",
-    "category": "Buildkite",
-    "aliases": []
-  },
-  {
     "name": "cocoapods",
     "image": "img-buildkite-64/cocoapods.png",
     "category": "Buildkite",
