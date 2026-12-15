@@ -6,6 +6,12 @@
     "aliases": ["cuelang"]
   },
   {
+    "name": "arm",
+    "image": "img-buildkite-64/arm.png",
+    "category": "Buildkite",
+    "aliases": ["arm64", "aarch64"]
+  },
+  {
     "name": "valkey",
     "image": "img-buildkite-64/valkey.png",
     "category": "Buildkite",
@@ -3034,12 +3040,6 @@
   {
     "name": "quick",
     "image": "img-buildkite-64/quick.png",
-    "category": "Buildkite",
-    "aliases": []
-  },
-  {
-    "name": "fabric",
-    "image": "img-buildkite-64/fabric.png",
     "category": "Buildkite",
     "aliases": []
   },
