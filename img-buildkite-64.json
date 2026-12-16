@@ -1,5 +1,11 @@
 [
   {
+    "name": "tempo",
+    "image": "img-buildkite-64/tempo.png",
+    "category": "Buildkite",
+    "aliases": []
+  },
+  {
     "name": "cue",
     "image": "img-buildkite-64/cue.png",
     "category": "Buildkite",
