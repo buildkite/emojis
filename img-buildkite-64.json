@@ -1,5 +1,11 @@
 [
   {
+    "name": "godot",
+    "image": "img-buildkite-64/godot.png",
+    "category": "Buildkite",
+    "aliases": []
+  },
+  {
     "name": "tanstack",
     "image": "img-buildkite-64/tanstack.png",
     "category": "Buildkite",
