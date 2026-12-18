@@ -52,5 +52,3 @@ each catalogue update as a normal npm patch update. Publishing reads the
 ## License
 
 Each logo is owned by their respective creators.
-
-The Godot icon is © 2017 Andrea Calabró, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It was resized from the [Godot Engine press kit](https://godotengine.org/press/); its use is also subject to the [Godot trademark policy](https://godot.foundation/policies-and-procedures/trademark-policy/).
