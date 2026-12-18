@@ -1,5 +1,11 @@
 [
   {
+    "name": "tailwindcss",
+    "image": "img-buildkite-64/tailwindcss.png",
+    "category": "Buildkite",
+    "aliases": []
+  },
+  {
     "name": "tempo",
     "image": "img-buildkite-64/tempo.png",
     "category": "Buildkite",
