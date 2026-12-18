@@ -1,5 +1,11 @@
 [
   {
+    "name": "tanstack",
+    "image": "img-buildkite-64/tanstack.png",
+    "category": "Buildkite",
+    "aliases": []
+  },
+  {
     "name": "tailwindcss",
     "image": "img-buildkite-64/tailwindcss.png",
     "category": "Buildkite",
