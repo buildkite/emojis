@@ -6,7 +6,7 @@ To use an emoji, write the name of the emoji in between colons, like :buildkite:
 
 ## Contributing a new emoji
 
-Missing your favorite tool? We welcome pull requests for new emojis! There's no need to open an issue or ask for permission first. Just follow the steps below:
+We welcome pull requests for new emojis and fixes to existing ones. No need to ask first! To add a new emoji:
 
 1. Check the [emoji catalogue](https://emoji.buildkite.com/) to make sure the emoji doesn't already exist
 1. Prepare a `64x64` PNG image following the [image guidelines](#image-guidelines) below
