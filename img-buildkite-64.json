@@ -1,5 +1,11 @@
 [
   {
+    "name": "supabase",
+    "image": "img-buildkite-64/supabase.png",
+    "category": "Buildkite",
+    "aliases": []
+  },
+  {
     "name": "fivetran",
     "image": "img-buildkite-64/fivetran.png",
     "category": "Buildkite",
